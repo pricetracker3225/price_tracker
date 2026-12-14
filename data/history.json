@@ -826,9 +826,13 @@
       {
         "date": "2026-12-13",
         "price": 14995.0
+      },
+      {
+        "date": "2026-12-14",
+        "price": 14995.0
       }
     ],
-    "last_ok": "2026-12-13",
+    "last_ok": "2026-12-14",
     "last_status": "ok"
   },
   "casio-gshock-ga2100as-5a": {
@@ -1284,9 +1288,13 @@
       {
         "date": "2026-12-13",
         "price": 6996.5
+      },
+      {
+        "date": "2026-12-14",
+        "price": 6996.5
       }
     ],
-    "last_ok": "2026-12-13",
+    "last_ok": "2026-12-14",
     "last_status": "ok"
   },
   "casio-vintage-a140we-2adf": {
@@ -1742,9 +1750,13 @@
       {
         "date": "2026-12-13",
         "price": 6495.0
+      },
+      {
+        "date": "2026-12-14",
+        "price": 6495.0
       }
     ],
-    "last_ok": "2026-12-13",
+    "last_ok": "2026-12-14",
     "last_status": "ok"
   },
   "titan-edge-flipkart": {
@@ -3254,7 +3266,7 @@
         "price": 4595.0
       }
     ],
-    "last_status": "ok",
+    "last_status": "failed",
     "last_ok": "2026-12-13"
   },
   "puma-fusionpro-myntra": {
