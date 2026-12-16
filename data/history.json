@@ -834,9 +834,13 @@
       {
         "date": "2026-12-15",
         "price": 14995.0
+      },
+      {
+        "date": "2026-12-16",
+        "price": 14995.0
       }
     ],
-    "last_ok": "2026-12-15",
+    "last_ok": "2026-12-16",
     "last_status": "ok"
   },
   "casio-gshock-ga2100as-5a": {
@@ -1300,9 +1304,13 @@
       {
         "date": "2026-12-15",
         "price": 6996.5
+      },
+      {
+        "date": "2026-12-16",
+        "price": 6996.5
       }
     ],
-    "last_ok": "2026-12-15",
+    "last_ok": "2026-12-16",
     "last_status": "ok"
   },
   "casio-vintage-a140we-2adf": {
@@ -1766,9 +1774,13 @@
       {
         "date": "2026-12-15",
         "price": 6495.0
+      },
+      {
+        "date": "2026-12-16",
+        "price": 6495.0
       }
     ],
-    "last_ok": "2026-12-15",
+    "last_ok": "2026-12-16",
     "last_status": "ok"
   },
   "titan-edge-flipkart": {
@@ -2136,10 +2148,14 @@
       {
         "date": "2026-12-15",
         "price": 11246.0
+      },
+      {
+        "date": "2026-12-16",
+        "price": 11246.0
       }
     ],
     "last_status": "ok",
-    "last_ok": "2026-12-15"
+    "last_ok": "2026-12-16"
   },
   "timex-chrono-tw2y70500ik-myntra": {
     "name": "Timex Chronograph Bracelet Watch (TW2Y70500IK)",
@@ -2514,10 +2530,14 @@
       {
         "date": "2026-12-15",
         "price": 3679.0
+      },
+      {
+        "date": "2026-12-16",
+        "price": 3679.0
       }
     ],
     "last_status": "ok",
-    "last_ok": "2026-12-15"
+    "last_ok": "2026-12-16"
   },
   "flipkart-link-2": {
     "name": "TIMEX Date Display with (Magnifier), Blue Dial Analog Watch  - For Men",
@@ -2864,10 +2884,14 @@
       {
         "date": "2026-12-15",
         "price": 3679.0
+      },
+      {
+        "date": "2026-12-16",
+        "price": 3679.0
       }
     ],
     "last_status": "ok",
-    "last_ok": "2026-12-15"
+    "last_ok": "2026-12-16"
   },
   "flipkart-link-3": {
     "name": "Logitech Pebble Keys 2 K380s Bluetooth Laptop-size Tablet Keyboard Compatible with Desktop, Laptop, Mac Easy to Use,Plug and Play,Quick, Comfy Durable body",
@@ -3222,10 +3246,14 @@
       {
         "date": "2026-12-15",
         "price": 2995.0
+      },
+      {
+        "date": "2026-12-16",
+        "price": 2995.0
       }
     ],
     "last_status": "ok",
-    "last_ok": "2026-12-15"
+    "last_ok": "2026-12-16"
   },
   "amazon-link-1": {
     "name": "Logitech Pebble 2 Combo Wireless Keyboard and Mouse",
